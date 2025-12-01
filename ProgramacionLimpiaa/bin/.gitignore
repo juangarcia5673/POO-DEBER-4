@@ -1,0 +1,14 @@
+/Actor.class
+/CSV.class
+/ContenidoAudiovisual.class
+/Documental.class
+/Investigador.class
+/Pelicula.class
+/Pelicula2.class
+/SerieTV.class
+/Temporada.class
+/domain/
+/repository/
+/service/
+/test/
+/ui/
